@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memberships | STAR GYM HOUSE</title>
+  <meta name="description" content="Choose Basic, Pro, or Infinite plan at Infinite GYM. Premium facilities, coaching, and first week free.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header site-header--solid scrolled" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html"><span class="logo__mark"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg></span><span class="logo__text">Infinite GYM</span></a>
+      <nav class="primary-nav" aria-label="Primary"><a href="about.html">About</a><a href="memberships.html">Memberships</a><a href="contact.html">Contact</a></nav>
+      <div class="site-header__ctas"><a class="btn btn--outline" href="contact.html">Find Club</a><a class="btn btn--primary" href="memberships.html">Join Now</a></div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile"><a href="about.html">About</a><a href="memberships.html">Memberships</a><a href="contact.html">Contact</a></nav>
+  </aside>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <h1>Membership Plans</h1>
+        <p>Pick the right plan and start with a free first week trial.</p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="plan-grid">
+          <article class="plan-card reveal">
+            <h3>Basic</h3><p class="plan-card__price">1,999</p><p class="plan-card__cadence">/month</p>
+            <ul><li>Gym floor access</li><li>1 fitness assessment</li><li>Locker support</li></ul>
+            <button class="btn btn--primary" data-open-modal="Basic">Join Now and Your first week is FREE</button>
+          </article>
+          <article class="plan-card reveal">
+            <h3>Pro</h3><p class="plan-card__price">3,499</p><p class="plan-card__cadence">/month</p>
+            <ul><li>All Basic benefits</li><li>Group classes included</li><li>Nutrition guidance</li></ul>
+            <button class="btn btn--primary" data-open-modal="Pro">Join Now and Your first week is FREE</button>
+          </article>
+          <article class="plan-card plan-card--popular reveal">
+            <p class="plan-card__ribbon">Most Popular</p>
+            <h3>Infinite</h3><p class="plan-card__price">5,999</p><p class="plan-card__cadence">/month</p>
+            <ul><li>All Pro benefits</li><li>Personal coach sessions</li><li>Priority recovery zone</li></ul>
+            <button class="btn btn--primary" data-open-modal="Infinite">Join Now and Your first week is FREE</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faq">
+        <button class="faq__q" aria-expanded="false">Any joining fee?</button><div class="faq__a"><p>No joining fee on current launch offer.</p></div>
+        <button class="faq__q" aria-expanded="false">Can I freeze membership?</button><div class="faq__a"><p>Yes, one freeze request per quarter is allowed.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>STAR GYM HOUSE</h3><p>Pachhtia Near Pathak Petrol Pump, Jaunpur IN 000000</p></div>
+      <div><h3>Opening Hours</h3><p>Mon-Sun: 24 Hours</p></div>
+      <div><a class="btn btn--primary" href="contact.html">Talk to Team</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta"><a class="btn btn--primary" href="memberships.html">Join Now</a><a class="btn btn--outline" href="tel:+917355233681">Call</a></div>
+
+  <div class="modal" id="joinModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__panel">
+      <button class="modal__close" data-close-modal aria-label="Close form">Back</button>
+      <h2 id="modalTitle">Join STAR GYM HOUSE</h2>
+      <form class="form" id="joinForm" novalidate>
+        <input type="hidden" name="plan" id="planField">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Phone<input type="tel" name="phone" required></label>
+        <!-- <label>Preferred Club<input type="text" name="club" required></label>
+        <label>Preferred Time<input type="text" name="time" required></label> -->
+        <p class="form__micro">We will call you within 24/48 hours.</p>
+        <button class="btn btn--primary" type="submit">Submit</button>
+        <p class="form__status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script type="application/ld+json" data-schema-src="assets/schema.jsonld"></script>
+  <script src="assets/scripts.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- README:
+    Replace placeholder images in /images and hero video sources in .hero__video.
+    Replace phone/address/hours/schema placeholders before launch.
+    Deploy: Drop all files on any static host (Hostinger/Netlify/FTP).
+  -->
+  <!-- Accessibility Checklist:
+    [ ] Keyboard nav works
+    [ ] Focus visible on all interactive elements
+    [ ] ARIA on modals/menus
+    [ ] Alt text placeholders present
+    [ ] Contrast checks for hero overlay
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STAR GYM HOUSE | Premium 24/7 Fitness Club</title>
+  <meta name="description" content="Infinite GYM: premium equipment, certified trainers, 24/7 access, and personalized coaching. Join now with your first week free.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="has-hero">
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Infinite GYM Home">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg>
+        </span>
+        <span class="logo__text">STAR GYM HOUSE</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="memberships.html">Memberships</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="site-header__ctas">
+        <a class="btn btn--outline" href="contact.html">Find Club</a>
+        <a class="btn btn--primary" href="memberships.html">Join Now</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SLIDER -->
+
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile">
+      <a href="about.html">About</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="#trainers">Trainers</a>
+      <a href="#faq">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="mobile-menu__ctas">
+      <a class="btn btn--outline" href="contact.html">Find Club</a>
+      <a class="btn btn--primary" href="memberships.html">Join Now</a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero" id="hero">
+      <!-- TODO: Replace poster + MP4/WEBM sources with final cinematic gym assets. -->
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline poster="images/hero-poster.jpg" aria-hidden="true">
+          <source src="images/hero-video.webm" type="video/webm">
+          <source src="images/hero-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <!-- HERO SECTION -->
+      <div class="container hero__content reveal">
+        <p class="hero__eyebrow">Premium Fitness Club</p>
+        <h1>Your Best Physique Start Here.</h1>
+        <p class="hero__sub">Premium equipment  24/7 access  Personal coaching.</p>
+        <div class="hero__actions">
+          <button class="btn btn--primary" data-open-modal="General">Join Now  Free First Week</button>
+          <a class="btn btn--ghost" href="contact.html">Book a Tour</a>
+        </div>
+        <p class="hero__trust">24/7 access  Certified trainers  Safe & sanitized</p>
+      </div>
+    </section>
+
+    <!-- FEATURES MENTIONED AFTER HERO SECTION -->
+
+    <section class="benefits">
+      <div class="container benefits__row">
+        <article class="benefit reveal"><span class="icon-dot"></span><h3>24/7 Access</h3></article>
+        <article class="benefit reveal"><span class="icon-dot"></span><h3>Certified Trainers</h3></article>
+        <article class="benefit reveal"><span class="icon-dot"></span><h3>Personalised Plans</h3></article>
+        <article class="benefit reveal"><span class="icon-dot"></span><h3>Nutrition Support</h3></article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2>Virtual Tour / Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-card reveal" data-lightbox-trigger data-full="images/gallery-1.jpg" aria-label="Open gym floor image">
+            <picture>
+              <source srcset="images/gallery-1-480.webp 480w, images/gallery-1-960.webp 960w" type="image/webp">
+              <img src="images/gallery-1.jpg" srcset="images/gallery-1-480.jpg 480w, images/gallery-1-960.jpg 960w" sizes="(max-width: 767px) 100vw, 33vw" loading="lazy" alt="Warm toned wide shot of Infinite GYM free weights zone">
+            </picture>
+          </button>
+          <button class="gallery-card reveal" data-lightbox-trigger data-full="images/gallery-2.jpg" aria-label="Open cardio zone image">
+            <picture>
+              <source srcset="images/gallery-2-480.webp 480w, images/gallery-2-960.webp 960w" type="image/webp">
+              <img src="images/gallery-2.jpg" srcset="images/gallery-2-480.jpg 480w, images/gallery-2-960.jpg 960w" sizes="(max-width: 767px) 100vw, 33vw" loading="lazy" alt="Members training in premium cardio section">
+            </picture>
+          </button>
+          <button class="gallery-card reveal" data-lightbox-trigger data-full="images/gallery-3.jpg" aria-label="Open studio classes image">
+            <picture>
+              <source srcset="images/gallery-3-480.webp 480w, images/gallery-3-960.webp 960w" type="image/webp">
+              <img src="images/gallery-3.jpg" srcset="images/gallery-3-480.jpg 480w, images/gallery-3-960.jpg 960w" sizes="(max-width: 767px) 100vw, 33vw" loading="lazy" alt="High-energy group class studio at Infinite GYM">
+            </picture>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+
+    <section class="section section--surface" id="plans">
+      <div class="container">
+        <div class="section__head">
+          <h2>Membership Plans</h2>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card reveal">
+            <h3>Basic</h3>
+            <p class="plan-card__price">1,999</p>
+            <p class="plan-card__cadence">/month</p>
+            <ul>
+              <li>Gym floor access</li>
+              <li>1 fitness assessment</li>
+              <li>Locker support</li>
+            </ul>
+            <button class="btn btn--primary" data-open-modal="Basic">Join Now Your First Week is FREE</button>
+          </article>
+          <article class="plan-card reveal">
+            <h3>Pro</h3>
+            <p class="plan-card__price">3,499</p>
+            <p class="plan-card__cadence">/month</p>
+            <ul>
+              <li>All Basic benefits</li>
+              <li>Group classes included</li>
+              <li>Nutrition guidance</li>
+            </ul>
+            <button class="btn btn--primary" data-open-modal="Pro">Join Now Your First Week is FREE</button>
+          </article>
+          <article class="plan-card plan-card--popular reveal">
+            <p class="plan-card__ribbon">Most Popular</p>
+            <h3>Infinite</h3>
+            <p class="plan-card__price">5,999</p>
+            <p class="plan-card__cadence">/month</p>
+            <ul>
+              <li>All Pro benefits</li>
+              <li>Personal coach sessions</li>
+              <li>Priority recovery zone</li>
+            </ul>
+            <button class="btn btn--primary" data-open-modal="Infinite">Join Now Your First Week is FREE</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="section__head">
+          <h2>Trainers</h2>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer-card reveal"><img loading="lazy" src="images/trainer-1.jpg" alt="Trainer Arjun Mehta strength specialist"><h3>Arjun Mehta</h3><p>Strength & Conditioning</p><p class="small">8+ years building athletic performance programs.</p><button class="btn btn--outline">Book a Free Consultation</button></article>
+          <article class="trainer-card reveal"><img loading="lazy" src="images/trainer-2.jpg" alt="Trainer Nisha Kapoor HIIT specialist"><h3>Nisha Kapoor</h3><p>Fat Loss & HIIT</p><p class="small">High-intensity coaching with sustainable routines.</p><button class="btn btn--outline">Book a Free Consultation</button></article>
+          <article class="trainer-card reveal"><img loading="lazy" src="images/trainer-3.jpg" alt="Trainer Kabir Shah mobility expert"><h3>Kabir Shah</h3><p>Mobility & Rehab</p><p class="small">Movement quality and injury-safe progression focus.</p><button class="btn btn--outline">Book a Free Consultation</button></article>
+          <article class="trainer-card reveal"><img loading="lazy" src="images/trainer-4.jpg" alt="Trainer Rhea Dsouza body recomposition coach"><h3>Rhea Dsouza</h3><p>Body Recomposition</p><p class="small">Smart nutrition and resistance training frameworks.</p><button class="btn btn--outline">Book a Free Consultation</button></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACILITIES -->
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section__head">
+          <h2>Facilities / Amenities</h2>
+        </div>
+        <ul class="amenities-list">
+          <li class="reveal">Sauna Recovery Lounge</li>
+          <li class="reveal">Group Classes Studio</li>
+          <li class="reveal">Free Weights Arena</li>
+          <li class="reveal">Advanced Cardio Deck</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section__head"><h2>Real Results. Real Members.</h2></div>
+        <div class="testimonial-videos">
+          <article class="video-card reveal"><div class="video-placeholder">Video Testimonial Placeholder</div><p class="small">TODO: Replace with embedded member story video #1</p></article>
+          <article class="video-card reveal"><div class="video-placeholder">Video Testimonial Placeholder</div><p class="small">TODO: Replace with embedded member story video #2</p></article>
+        </div>
+        <div class="quote-grid">
+          <blockquote class="quote reveal"><p>"3 months in and my stamina is completely transformed."</p><cite>Mumbai</cite></blockquote>
+          <blockquote class="quote reveal"><p>"Coaches are supportive and the gym stays spotless."</p><cite>Pune</cite></blockquote>
+          <blockquote class="quote reveal"><p>"Best decision for my health this year."</p><cite>Bengaluru</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container steps">
+        <article class="step reveal"><h3>Join</h3><p>Pick your membership and lock your slot in minutes.</p></article>
+        <article class="step reveal"><h3>Train</h3><p>Follow a personalized roadmap with expert supervision.</p></article>
+        <article class="step reveal"><h3>Track</h3><p>Measure progress weekly and level up consistently.</p></article>
+      </div>
+    </section>
+
+<!-- BLOG/TIPS -->
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head"><h2>Blog / Tips</h2></div>
+        <div class="blog-grid">
+          <article class="blog-card reveal"><h3>5 Form Fixes For Better Squats</h3><p>Simple alignment cues that improve depth and safety fast.</p></article>
+          <article class="blog-card reveal"><h3>High-Protein Meal Ideas Under 15 Minutes</h3><p>Quick recipes for muscle recovery and fat loss support.</p></article>
+          <article class="blog-card reveal"><h3>How To Build A Sustainable 4-Day Routine</h3><p>A practical split for busy professionals with steady progress.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+
+    <section class="section section--surface" id="faq">
+      <div class="container">
+        <div class="section__head"><h2>FAQ</h2></div>
+        <div class="faq">
+          <button class="faq__q" aria-expanded="false">Can I visit before joining?</button><div class="faq__a"><p>Yes, you can also do trial workout.</p></div>
+          <button class="faq__q" aria-expanded="false">Do you offer personal training?</button><div class="faq__a"><p>Yes, available in Pro and Infinite plans.</p></div>
+          <button class="faq__q" aria-expanded="false">Is there parking?</button><div class="faq__a"><p>Yes, dedicated member parking is available.</p></div>
+        </div>
+      </div>
+    </section>
+
+<!-- CONTACT US BUTTON -->
+
+    <section class="section">
+      <div class="container contact-split">        <form class="form reveal" data-lead-form novalidate>
+          <h3>Contact Us</h3>
+          <label>Name<input type="text" name="name" required></label>
+          <label>Phone<input type="tel" name="phone" required></label>          <p class="form__micro">We can call you within 24/48 hour.</p>
+          <button class="btn btn--primary" type="submit">Submit</button>
+          <p class="form__status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+<!-- FOOTER -->
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>STAR GYM HOUSE</h3><p>Pachhtia Near Pathak Petrol Pump, Jaunpur IN 000000</p></div>
+      <div><h3>Opening Hours</h3><p>Mon-Sun: 24 Hours</p></div>
+      <form class="newsletter" novalidate>
+        <!-- <h3>Newsletter</h3>
+        <label class="sr-only" for="newsEmail">Email</label> -->
+        <!-- <input id="newsEmail" type="email" placeholder="Your email"> -->
+        <button class="btn btn--primary" type="button">Subscribe</button>
+      </form>
+      <div class="socials" aria-label="Social links">
+        <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M13 4h4v4h-2v3h2v4h-2v5h-4v-5H9v-4h2V8a4 4 0 0 1 4-4z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta">
+    <a class="btn btn--primary" href="memberships.html">Join Now</a>
+    <a class="btn btn--outline" href="tel:+917355233681">Call</a>
+  </div>
+
+  <div class="modal" id="joinModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__panel">
+      <button class="modal__close" data-close-modal aria-label="Close form"></button>
+      <h2 id="modalTitle">Join STAR GYM HOUSE</h2>
+      <form class="form" id="joinForm" novalidate>
+        <input type="hidden" name="plan" id="planField">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Phone<input type="tel" name="phone" required></label>
+        <!-- <label>Preferred Club<input type="text" name="club" required></label> -->
+        <label>Preferred Time<input type="text" name="time" required></label>
+        <p class="form__micro">We Will Contact you in 24hr</p>
+        <button class="btn btn--primary" type="submit">Submit</button>
+        <p class="form__status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery viewer">
+    <button class="lightbox__close" aria-label="Close image"></button>
+    <button class="lightbox__prev" aria-label="Previous image"></button>
+    <img class="lightbox__img" src="images/gallery-1.jpg" alt="Expanded gallery image">
+    <button class="lightbox__next" aria-label="Next image"></button>
+  </div>
+
+  <script type="application/ld+json" data-schema-src="assets/schema.jsonld"></script>
+  <script src="assets/scripts.js" defer></script>
+</body>
+</html>
